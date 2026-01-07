@@ -1,0 +1,70 @@
+{
+  "hotel_name": "STAY by Love Ahangama",
+  "city": "Ahangama",
+  "photos": [
+    {
+      "filename": "photo-01.jpg",
+      "path": "/images/hotel/photo-01.jpg",
+      "index": 0,
+      "size_kb": 574
+    },
+    {
+      "filename": "photo-02.jpg",
+      "path": "/images/hotel/photo-02.jpg",
+      "index": 1,
+      "size_kb": 141
+    },
+    {
+      "filename": "photo-03.jpg",
+      "path": "/images/hotel/photo-03.jpg",
+      "index": 2,
+      "size_kb": 276
+    },
+    {
+      "filename": "photo-04.jpg",
+      "path": "/images/hotel/photo-04.jpg",
+      "index": 3,
+      "size_kb": 248
+    },
+    {
+      "filename": "photo-05.jpg",
+      "path": "/images/hotel/photo-05.jpg",
+      "index": 4,
+      "size_kb": 282
+    },
+    {
+      "filename": "photo-06.jpg",
+      "path": "/images/hotel/photo-06.jpg",
+      "index": 5,
+      "size_kb": 152
+    },
+    {
+      "filename": "photo-07.jpg",
+      "path": "/images/hotel/photo-07.jpg",
+      "index": 6,
+      "size_kb": 150
+    },
+    {
+      "filename": "photo-08.jpg",
+      "path": "/images/hotel/photo-08.jpg",
+      "index": 7,
+      "size_kb": 229
+    },
+    {
+      "filename": "photo-09.jpg",
+      "path": "/images/hotel/photo-09.jpg",
+      "index": 8,
+      "size_kb": 249
+    }
+  ],
+  "place_info": {
+    "name": "STAY by Love Ahangama",
+    "address": "Wijesinghe Mawatha, Ahangama 80650, Sri Lanka",
+    "rating": 5,
+    "reviews_count": 2,
+    "phone": "071 627 1683",
+    "website": null,
+    "place_id": "ChIJsaoP2ikT4ToRiRCOAsK1Svo"
+  },
+  "error": null
+}
